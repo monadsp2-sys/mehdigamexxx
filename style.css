@@ -1,0 +1,246 @@
+body{
+
+    margin:0;
+    padding:0;
+
+    text-align:center;
+
+    font-family:Arial,sans-serif;
+
+    background:white;
+
+}
+
+
+
+h1{
+
+    margin-top:20px;
+
+}
+
+
+
+#score,#record{
+
+    color:black;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin:10px;
+
+}
+
+
+
+
+
+/* صفحه بازی */
+
+#game{
+
+    width:95%;
+
+    max-width:600px;
+
+    height:200px;
+
+    margin:30px auto;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-bottom:4px solid black;
+
+    background:skyblue;
+
+}
+
+
+
+
+
+/* ابرها */
+
+#cloud{
+
+    position:absolute;
+
+    top:20px;
+
+    left:100px;
+
+    font-size:45px;
+
+}
+
+
+
+#cloud2{
+
+    position:absolute;
+
+    top:60px;
+
+    left:350px;
+
+    font-size:35px;
+
+}
+
+
+
+
+
+/* بازیکن */
+
+#player{
+
+    width:40px;
+
+    height:auto;
+
+    position:absolute;
+
+    left:50px;
+
+    bottom:0;
+
+    transition:bottom .2s;
+
+}
+
+
+
+
+
+/* کاکتوس بزرگ */
+
+#cactus{
+
+    position:absolute;
+
+    right:0;
+
+    bottom:0;
+
+    font-size:50px;
+
+}
+
+
+
+
+
+/* کاکتوس کوچک */
+
+#cactus2{
+
+    position:absolute;
+
+    right:-350px;
+
+    bottom:0;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+/* دکمه پرش گوشی */
+
+#jumpButton{
+
+    width:130px;
+
+    height:65px;
+
+    margin-top:15px;
+
+    background:red;
+
+    color:white;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    border:none;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+#jumpButton:active{
+
+    transform:scale(.9);
+
+}
+
+
+
+
+
+
+/* مخصوص گوشی */
+
+@media(max-width:700px){
+
+
+    h1{
+
+        font-size:26px;
+
+    }
+
+
+    #score,#record{
+
+        font-size:20px;
+
+    }
+
+
+    #game{
+
+        width:95%;
+
+        height:180px;
+
+    }
+
+
+    #player{
+
+        width:38px;
+
+        left:35px;
+
+    }
+
+
+    #cactus{
+
+        font-size:45px;
+
+    }
+
+
+    #cactus2{
+
+        font-size:28px;
+
+    }
+
+
+}
